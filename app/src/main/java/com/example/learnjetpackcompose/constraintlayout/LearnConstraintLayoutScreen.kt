@@ -13,7 +13,7 @@ import androidx.constraintlayout.compose.ChainStyle
 import androidx.constraintlayout.compose.ConstraintLayout
 
 @Composable
-fun ConstraintLayoutScreen() {
+fun LearnConstraintLayoutScreen() {
     ConstraintLayout(modifier = Modifier.fillMaxSize()) {
         // 1- Define the references for the Constrains
         // createRefs(): generates unique references for the composables,
