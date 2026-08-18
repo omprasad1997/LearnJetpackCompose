@@ -2,7 +2,7 @@
 
 <p align="center">
     <img
-        src="screenshots/ouput_screenshot.png"
+        src="screenshots/newsapp_screenshot.png"
         alt="App Screenshot"
         width="300">
 </p>
