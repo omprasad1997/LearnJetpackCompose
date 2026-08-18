@@ -1,4 +1,4 @@
-<h1 align="center">Course App</h1>
+<h1 align="center">News App</h1>
 
 <p align="center">
     <img
